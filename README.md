@@ -56,6 +56,24 @@ app using live repository data, safe defaults, and Addono-flavoured examples.
 
 ---
 
+### 🎞️ pr-visual-evidence
+
+Attach before-and-after screenshots or screen recordings directly to pull requests when a change includes a visual fix or visible change.
+
+**Use when:**
+- A PR fixes or changes visible UI, rendering, layout, animation, or gameplay
+- Reviewers need visual proof of the before/after state on the PR
+- You want to attach images or videos to a new or existing PR via GitHub CLI
+
+**Key capabilities:**
+- Captures before/after screenshots or screen recordings
+- Uploads images and videos inline with `gh pr create/edit/comment --attach`
+- Supports image alt text, multiple attachments per command, and inline video playback
+
+[→ View skill](skills/pr-visual-evidence/SKILL.md)
+
+---
+
 ### 🛠️ create-skill
 
 A meta-skill for creating new skills. The full upstream skill is vendored into this repository from a pinned snapshot so package installers receive the entire skill directory, including `references/` content.
